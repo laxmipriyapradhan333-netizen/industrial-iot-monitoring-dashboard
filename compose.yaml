@@ -1,0 +1,16 @@
+services:
+  backend:
+    build: ./backend-application
+    container_name: python-backend
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env
+
+  frontend:
+    build: ./frontend-application
+    container_name: react-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
