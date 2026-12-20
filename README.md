@@ -80,3 +80,8 @@ Azure Cloud | DevOps | Infrastructure | Docker | Terraform
 ## 📊 Industrial IoT Dashboard Preview
 
 ![Dashboard](screenshots/dashboard.png)
+
+## 🔗 Professional Portfolio
+
+- [LinkedIn — Laxmipriya Pradhan](https://www.linkedin.com/in/laxmipriya-pradhan-243853143/)
+- [GitHub Portfolio](https://github.com/laxmipriyapradhan333-netizen)
