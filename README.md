@@ -77,3 +77,6 @@ Backend: http://localhost:5000
 Azure Cloud | DevOps | Infrastructure | Docker | Terraform
 
 [GitHub Profile](https://github.com/laxmipriyapradhan333-netizen)
+## 📊 Industrial IoT Dashboard Preview
+
+![Dashboard](screenshots/dashboard.png)
